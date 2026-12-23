@@ -72,5 +72,5 @@ Available for remote contracts. Based in Lagos, Nigeria (GMT+1). I work US and E
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/joy-fajendagba)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fajendagbajoy@gmail.com)
-[![Clarity](https://img.shields.io/badge/Clarity-D14836?style=for-the-badge&logo=gmail&logoColor=brown)](https://clarityonlove.com)
+[![Clarity](https://img.shields.io/badge/Clarity-D14836?style=for-the-badge&logo=google-chrome&logoColor=brown)](https://clarityonlove.com)
 [![MirrorLog](https://img.shields.io/badge/MirrorLog-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://mirrorlog.com)
